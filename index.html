@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movie Details Lookup</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="container">
+      <h1 class="page-title">🎬 Movie Details Lookup</h1>
+
+      <div>
+        <input type="text" id="movie-input" placeholder="Enter movie name" />
+        <button id="searchBtn">Search</button>
+      </div>
+
+      <p id="errorMsg"></p>
+
+      <div class="movie-card">
+        <img src="" id="posterImg" alt="Movie Poster">
+        <div class="movie-info">
+          <h2 id="title"></h2>
+          <p id="year"></p>
+          <p id="type"></p>
+          <p id="imgError"></p>
+          <p id="rating"></p>
+          <p id="summary"></p>  
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+

@@ -1,0 +1,128 @@
+/* Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #eef2f7, #d9e4f5);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 50px;
+}
+
+.container {
+  width: 90%;
+  max-width: 700px;
+  text-align: center;
+}
+
+/* Page Title */
+.page-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #1e3a8a;
+}
+
+/* Search Section */
+.search-section {
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 12px 14px;
+  width: 60%;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+}
+
+input:focus {
+  border-color: #4f46e5;
+}
+
+button {
+  padding: 12px 20px;
+  margin-left: 10px;
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(79, 70, 229, 0.4);
+}
+
+/* Error Message */
+#errorMsg {
+  margin-top: 12px;
+  color: #e11d48;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* Movie Card */
+.movie-card {
+  display: flex;
+  flex-direction: row;
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+  margin-top: 30px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.movie-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.18);
+}
+
+/* Movie Poster */
+.movie-card img {
+  width: 250px;
+  height: 350px;
+  object-fit: cover;
+  border-right: 1px solid #ddd;
+}
+
+/* Movie Info */
+.movie-info {
+  padding: 20px 16px;
+  text-align: left;
+  flex: 1;
+}
+
+.movie-info h2 {
+  font-size: 24px;
+  color: #111827;
+  margin-bottom: 12px;
+}
+
+.movie-info p {
+  font-size: 14px;
+  color: #4b5563;
+  margin-bottom: 8px;
+}
+
+.movie-info p strong {
+  color: #111827;
+}
+
+.movie-info .summary {
+  margin-top: 12px;
+  line-height: 1.5;
+  font-size: 14px;
+  color: #374151;
+}
